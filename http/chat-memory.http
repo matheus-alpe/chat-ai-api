@@ -1,0 +1,24 @@
+### Start a new chat
+POST http://localhost:8080/v1/chat-memory/start
+Content-Type: application/json
+
+{
+    "message": "Hi, my name is Matheus. Tell me a joke!"
+}
+
+### Continue an existing chat
+POST http://localhost:8080/v1/chat-memory/{chatId}
+Content-Type: application/json
+
+{
+    "message": "Who am I?"
+}
+
+### List all chats (sidebar list)
+GET http://localhost:8080/v1/chat-memory
+Content-Type: application/json
+
+### Get messages for a selected chat
+GET http://localhost:8080/v1/chat-memory/{chatId}
+Content-Type: application/json
+
